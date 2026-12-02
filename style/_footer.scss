@@ -1,5 +1,5 @@
 .footer {
-    background-color: #263238;
+    background-color: $secondary;
     padding: 60px 0 20px;
 }
 
@@ -7,13 +7,12 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    /*gap: 156px;*/
     margin-bottom: 80px;
 }
 
 .footer__item {
     h4 {
-        color: #FFFFFF;
+        color: $white;
         margin-bottom: 24px;
         font-size: 20px;
         line-height: 28px;
@@ -29,7 +28,7 @@
             line-height: 20px;
 
             a {
-                color: #F5F7FA;
+                color: $light;
                 font-size: 14px;
 
                 &:hover {
@@ -43,7 +42,7 @@
 
 .footer__form {
     width: 291px;
-    background-color: #3B464C;
+    background-color: $light-secondary;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -63,7 +62,7 @@
         padding: 12px;
         padding-right: 0;
         outline: none;
-        color: #ffffff;
+        color: $white;
         font-size: 14px;
         line-height: 20px;
 
@@ -88,7 +87,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        background-color: #3B464C;
+        background-color: $light-secondary;
         border-radius: 50%;
     }
 
