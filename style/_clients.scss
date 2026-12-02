@@ -1,15 +1,6 @@
 .clients {
     padding: 100px 0 50px;
 
-    h2 {
-        text-align: center;
-        font-size: 36px;
-        line-height: 44px;
-        font-weight: 600;
-        color: $grey;
-        margin-bottom: 8px;
-    }
-
     p {
         text-align: center;
         font-size: 16px;
@@ -17,10 +8,24 @@
         color: $grey;
         margin-bottom: 32px;
     }
+
+    @media (max-width:$breakpoint-md) {
+        padding: 80px 0 40px;
+    }
 }
 
 .clients__logos {
     display: flex;
     gap: 80px;
     justify-content: center;
+
+    @media (max-width:$breakpoint-lg) {
+        gap: 36px;
+    }
+
+    @media (max-width:$breakpoint-md) {
+        flex-wrap: wrap;
+        column-gap: 26px;
+        row-gap: 16px;
+    }
 }

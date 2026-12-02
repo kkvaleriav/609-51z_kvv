@@ -1,28 +1,38 @@
 .promo {
     background-color: $light;
     padding: 96px 0;
+
+    @media (max-width:$breakpoint-md) {
+        padding: 60px 0;
+    }
 }
 
 .promo__content {
     display: flex;
     align-items: center;
     gap: 111px;
+
+    @media (max-width:$breakpoint-lg) {
+        gap: 30px;
+
+        img {
+            width: 300px;
+        }
+    }
+
+    @media (max-width:$breakpoint-md) {
+        flex-direction: column-reverse;
+    }
 }
 
 .promo__group {
-    h1 {
-        font-size: 64px;
-        line-height: 76px;
-        font-weight: 600;
-        color: $grey;
-        margin-bottom: 16px;
-    }
-
-    h1 span {
-        color: $primary;
-    }
-
     p {
         margin-bottom: 32px;
+    }
+
+    button {
+        @media (max-width:$breakpoint-md) {
+            width: 100%;
+        }
     }
 }
