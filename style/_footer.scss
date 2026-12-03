@@ -11,7 +11,6 @@
 
     @media (max-width:$breakpoint-lg) {
         flex-wrap: wrap;
-        ;
     }
 
     @media (max-width:$breakpoint-md) {
@@ -101,6 +100,10 @@
         .button_icon {
             padding-left: 0;
         }
+    }
+
+    @media (max-width:$breakpoint-sm) {
+        max-width: 100%;
     }
 }
 

@@ -1,9 +1,9 @@
 .promo {
     background-color: $light;
-    padding: 96px 0;
+    padding: 180px 0 96px;
 
     @media (max-width:$breakpoint-md) {
-        padding: 60px 0;
+        padding: 121px 0 60px;
     }
 }
 
@@ -22,6 +22,10 @@
 
     @media (max-width:$breakpoint-md) {
         flex-direction: column-reverse;
+
+        img {
+            width: 100%;
+        }
     }
 }
 

@@ -28,4 +28,8 @@
         column-gap: 26px;
         row-gap: 16px;
     }
+
+    @media (max-width:$breakpoint-sm) {
+        padding: 0 17px;
+    }
 }
